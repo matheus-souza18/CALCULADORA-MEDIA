@@ -1,0 +1,18 @@
+body {
+    font-family: monospace;
+    background-color: #e0e0e0;
+    color: black;
+    padding: 10px;
+  }
+  
+  input {
+    margin-bottom: 10px;
+    width: 200px;
+  }
+  
+  button {
+    background-color: gray;
+    color: white;
+    padding: 5px;
+    border: 1px solid black;
+  }
